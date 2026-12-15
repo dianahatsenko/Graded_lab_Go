@@ -76,7 +76,6 @@ func MergeAll(chunks [][]int) []int {
 	if len(chunks) == 0 {
 		return nil
 	}
-	// Merge in pairs, round after round (fast for many chunks).
 	cur := make([][]int, len(chunks))
 	copy(cur, chunks)
 	for len(cur) > 1 {
