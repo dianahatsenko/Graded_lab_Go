@@ -120,7 +120,7 @@ func ConcurrentSort(nums []int) []int {
 func ParseNumbers(text string) ([]int, error) {
 	var nums []int
 	for i, line := range strings.Split(text, "\n") {
-		line = strings.TrimSpace(line) // removes spaces, tabs and \r
+		line = strings.TrimSpace(line) 
 		if line == "" {
 			continue
 		}
